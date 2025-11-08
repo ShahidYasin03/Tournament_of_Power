@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Tournament of Power</title>
+  </head>
+  <body>
+    <h1>Tournament of Power</h1>
+    <div class="container">
+      <div id="matchesContainer"></div>
+
+      <div class="scoreboard">
+        <h2>Scoreboard</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Player</th>
+              <th>Matches Played</th>
+              <th>Wins</th>
+              <th>Points</th>
+            </tr>
+          </thead>
+          <tbody id="scoreboardBody"></tbody>
+        </table>
+      </div>
+
+      <div class="results">
+        <h2>Results</h2>
+        <ul id="resultsList"></ul>
+      </div>
+
+      <div class="semifinals">
+        <h2>Semifinal Results</h2>
+        <div id="semifinalsList">
+          Semifinals will be calculated after all matches are played.
+        </div>
+      </div>
+
+    </div>
+  </body>
+  <script src="script.js"></script>
+</html>
